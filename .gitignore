@@ -13,3 +13,7 @@
 .pnp.*
 node_modules
 dist/
+
+# personal puzzle inputs stay private (AoC asks not to publish them); keep the empty template file
+src/tasks/*/source
+!src/tasks/_template/source
