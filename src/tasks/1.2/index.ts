@@ -20,7 +20,6 @@ export default task(__dirname, {
       (a, b) => a[1].count - b[1].count,
     );
     const result = x[0][1].number * x[1][1].number * x[2][1].number;
-    console.log("result", result);
     return result;
   },
 });

@@ -19,11 +19,7 @@ export default task(__dirname, {
     const x = Array.from(numberStats.entries()).sort(
       (a, b) => b[1].count - a[1].count,
     );
-    console.log("x", x);
-    console.log("x0", x[0]);
-    console.log("x0", x[0][1].number);
     const result = x[0][1].number * x[1][1].number * x[2][1].number;
-    console.log("result", result);
     return result;
   },
 });
