@@ -5,8 +5,7 @@ export default task(__dirname, {
   solve: (input, debug) => {
     const rows = lines(input);
 
-    const numberStats: Map<number, { number: number; count: number }> =
-      new Map();
+    const numberStats: Map<number, { number: number; count: number }> = new Map();
     for (const row of rows) {
       const oldnumber = numberStats.get(Number.parseInt(row))?.count ?? 0;
       const newCount = oldnumber + 1;
@@ -16,9 +15,7 @@ export default task(__dirname, {
       });
     }
 
-    const x = Array.from(numberStats.entries()).sort(
-      (a, b) => a[1].count - b[1].count,
-    );
+    const x = Array.from(numberStats.entries()).sort((a, b) => a[1].count - b[1].count);
     const result = x[0][1].number * x[1][1].number * x[2][1].number;
     return result;
   },
